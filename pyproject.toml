@@ -12,14 +12,14 @@ requires-python = ">=3.10"
 authors = [{ name = "semcod", email = "tom@sapletta.com" }]
 keywords = ["mcp", "semcod", "cursor", "ide", "llm", "code-quality"]
 dependencies = [
-  "click>=8.0",
+  "click>=8.5.1",
   "httpx>=0.26.0",
-  "pyyaml>=6.0",
-  "rich>=13.0",
+  "pyyaml>=6.0.3",
+  "rich>=13.9.4",
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8.0"]
+dev = ["pytest>=8.4.2"]
 
 [project.scripts]
 semcod-mcp = "semcod_mcp.cli:main"
