@@ -20,7 +20,7 @@ versioning:
   strategy: semver
   files:
   - VERSION
-  - venv/lib/python3.13/site-packages/cryptography/__init__.py:__version__
+  - pyproject.toml:version
   bump_rules:
     patch: 10
     minor: 50
