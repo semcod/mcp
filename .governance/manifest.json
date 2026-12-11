@@ -16,7 +16,7 @@
     "idleTakeover": {
       "enabled": true,
       "idleMinutes": 30,
-      "leaseMinutes": 60
+      "leaseMinutes": 480
     },
     "integration": {
       "requiredForPaths": [
