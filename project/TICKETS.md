@@ -27,5 +27,6 @@ This file indexes governance tickets without taking ownership of
 | **ticket-032** | [`README.md`](./ticket-032/README.md) | - | - | - | - | - |
 | **ticket-035** | [`README.md`](./ticket-035/README.md) | - | - | - | - | - |
 | **ticket-036** | [`README.md`](./ticket-036/README.md) | - | - | - | - | - |
-| **ticket-037** | [`README.md`](./ticket-037/README.md) | - | - | - | - | - |
+| **ticket-037** | [`README.md`](./ticket-037/README.md) | - | - |  [`ai-antigravity.md`](./ticket-037/ai-antigravity.md) | - | - |
+| **ticket-038** | [`README.md`](./ticket-038/README.md) | - | - | - | - | - |
 <!-- AUTO:TICKET_INDEX:END -->
