@@ -1,0 +1,41 @@
+{
+  "schema": "new-project.intent/v3",
+  "ticket": "ticket-038",
+  "summary": "Retire landed and duplicate active tickets",
+  "workstream": "governance",
+  "classification": {
+    "kind": "SERVICE",
+    "priority": "P2",
+    "origin": "health"
+  },
+  "allowedPaths": [
+    "project/ticket-038/**",
+    "TODO.md",
+    "project/TICKETS.md",
+    "project/governance-check.sh",
+    "project/ticket-018/**",
+    "project/ticket-019/**",
+    "project/ticket-020/**",
+    "project/ticket-021/**",
+    "project/ticket-022/**",
+    "project/ticket-024/**",
+    "project/ticket-025/**",
+    "project/ticket-026/**",
+    "project/ticket-028/**",
+    "project/ticket-030/**",
+    "project/ticket-031/**",
+    "project/ticket-035/**",
+    "project/ticket-036/**",
+    "project/ticket-037/**",
+    ".governance/ticket-activity.override.json",
+    ".governance/ticket-activity-override.schema.json",
+    ".governance/ticket-activity.json"
+  ],
+  "forbiddenPaths": [
+    "project/ticket-*/user-*.md"
+  ],
+  "stacks": [],
+  "dependsOn": [],
+  "conflictsWith": [],
+  "integrationTicket": null
+}
